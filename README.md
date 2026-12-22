@@ -1,20 +1,21 @@
 <p align="center">
-  <img src="assets/hero-banner.svg" alt="Jaycrest — One-click local AI coding &amp; productivity harness by Ellijay Labs" width="100%" />
+  <img src="assets/hero-banner.svg" alt="Jaycrest — Local AI for everyone, by Ellijay Labs" width="100%" />
 </p>
 
 <p align="center">
   <a href="https://github.com/noahdwaddell/jaycrest-releases/releases/latest">
-    <img src="https://img.shields.io/github/v/release/noahdwaddell/jaycrest-releases?style=for-the-badge&color=3B82F6&label=Latest%20Release" alt="Latest Release" />
+    <img src="https://img.shields.io/github/v/release/noahdwaddell/jaycrest-releases?style=for-the-badge&color=3B82F6&label=Release" alt="Latest Release" />
   </a>
   <a href="https://github.com/noahdwaddell/jaycrest-releases/releases">
-    <img src="https://img.shields.io/github/downloads/noahdwaddell/jaycrest-releases/total?style=for-the-badge&color=10B981&label=Downloads" alt="Total Downloads" />
+    <img src="https://img.shields.io/github/downloads/noahdwaddell/jaycrest-releases/total?style=for-the-badge&color=10B981&label=Total%20Downloads" alt="Total Downloads" />
   </a>
-  <img src="https://img.shields.io/badge/Windows%20%7C%20macOS%20%7C%20Linux-0F172A?style=for-the-badge&logo=tauri&logoColor=24C8DB" alt="Platforms" />
-  <img src="https://img.shields.io/badge/Local--First-No%20Telemetry-1E293B?style=for-the-badge" alt="Local-First" />
+  <img src="https://img.shields.io/badge/Platforms-Win%20%E2%80%A2%20Mac%20%E2%80%A2%20Linux-24C8DB?style=for-the-badge&logo=tauri&logoColor=white&labelColor=1E293B" alt="Platforms" />
+  <img src="https://img.shields.io/badge/Local--First-No%20Telemetry-0F172A?style=for-the-badge&labelColor=334155" alt="Local-First" />
 </p>
 
 <p align="center">
-  <strong>Run powerful local LLMs &amp; image generation on everyday hardware — no Ollama, LM Studio, or Python setup required.</strong><br />
+  <strong>Local AI for everyone.</strong><br />
+  Run powerful local LLMs &amp; image generation on everyday hardware — no Ollama, LM Studio, or Python setup required.<br />
   Seamless Bring-Your-Own-Key (BYOK) cloud fallback whenever you want frontier models.
 </p>
 
