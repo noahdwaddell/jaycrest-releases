@@ -1,0 +1,98 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 380" fill="none">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1200" y2="380" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#090D16" />
+      <stop offset="55%" stop-color="#0B1120" />
+      <stop offset="100%" stop-color="#0F172A" />
+    </linearGradient>
+    <radialGradient id="glow1" cx="0" cy="0" r="1" gradientUnits="userSpaceOnUse" gradientTransform="translate(260 190) scale(360 280)">
+      <stop offset="0%" stop-color="#3B82F6" stop-opacity="0.30" />
+      <stop offset="60%" stop-color="#2250B5" stop-opacity="0.09" />
+      <stop offset="100%" stop-color="#090D16" stop-opacity="0" />
+    </radialGradient>
+    <radialGradient id="glow2" cx="0" cy="0" r="1" gradientUnits="userSpaceOnUse" gradientTransform="translate(1030 70) scale(320 220)">
+      <stop offset="0%" stop-color="#38BDF8" stop-opacity="0.16" />
+      <stop offset="100%" stop-color="#090D16" stop-opacity="0" />
+    </radialGradient>
+    <pattern id="grid" width="40" height="40" patternUnits="userSpaceOnUse">
+      <path d="M 40 0 L 0 0 0 40" fill="none" stroke="#94A3B8" stroke-opacity="0.06" stroke-width="1" />
+    </pattern>
+    <linearGradient id="borderGrad" x1="0" y1="0" x2="1200" y2="380" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#3B82F6" stop-opacity="0.45" />
+      <stop offset="50%" stop-color="#334155" stop-opacity="0.35" />
+      <stop offset="100%" stop-color="#38BDF8" stop-opacity="0.35" />
+    </linearGradient>
+    <clipPath id="cardClip">
+      <rect width="1200" height="380" rx="24" />
+    </clipPath>
+  </defs>
+
+  <g clip-path="url(#cardClip)">
+    <rect width="1200" height="380" fill="url(#bg)" />
+    <rect width="1200" height="380" fill="url(#grid)" />
+    <rect width="1200" height="380" fill="url(#glow1)" />
+    <rect width="1200" height="380" fill="url(#glow2)" />
+
+    <!-- Subtle decorative accent arcs -->
+    <circle cx="215" cy="190" r="128" stroke="#3B82F6" stroke-opacity="0.16" stroke-width="1.5" />
+    <circle cx="215" cy="190" r="158" stroke="#74AEFF" stroke-opacity="0.08" stroke-width="1" stroke-dasharray="6 8" />
+
+    <!-- Logo emblem container -->
+    <rect x="115" y="90" width="200" height="200" rx="44" fill="#0F172A" fill-opacity="0.88" stroke="#3B82F6" stroke-opacity="0.35" stroke-width="1.5" />
+
+    <!-- Jaycrest blue jay mark -->
+    <g transform="translate(131, 106) scale(1.4)">
+      <path d="M 54 58 C 40 43 26 26 22 12 C 36 18 52 34 65 50 Z" fill="#2250B5" />
+      <path d="M 46 70 C 33 80 20 90 10 98 C 14 102 18 104 22 104 C 33 96 44 88 53 81 Z" fill="#2250B5" />
+      <path d="M 46 70 C 34 79 22 88 12 97 L 17 100 C 29 92 40 84 49 76 Z" fill="#3B82F6" />
+      <path d="M 11 97.5 C 13 99.8 16 102.2 19 103.2 L 23.5 99.8 L 16.5 94 Z" fill="#F1F5F9" />
+      <path d="M 18 93 L 24 88.5 L 27.5 93 L 21.5 97.5 Z" fill="#0F172A" />
+      <path d="M 63 12 C 74 16 86 24 94 34 L 93 44 C 94 56 86 72 72 81 C 59 89 45 87 40 77 C 41 66 49 54 61 44 C 66 36 67 24 63 12 Z" fill="#3B82F6" />
+      <path d="M 63 12 C 74 16 84 23 91 31 C 83 27 74 23 67 21 C 66 17 65 14 63 12 Z" fill="#74AEFF" />
+      <path d="M 63 12 C 66 22 66 34 61 44 C 54 50 48 58 43 66 C 48 53 56 42 63 34 C 65 26 65 18 63 12 Z" fill="#2250B5" />
+      <path d="M 93 43 C 85 45 78 40 74 31 C 69 39 67 51 64 63 C 61 73 54 81 47 84 C 60 87 75 81 84 71 C 92 62 94 52 93 43 Z" fill="#F1F5F9" />
+      <path d="M 51 84 C 58 76 64 62 67 48 C 69 38 71 31 74 28 C 76 31 79 37 84 40 C 87 42 90 43 93 43 C 89 45 84 44 80 41 C 76 39 74 35 73 32 C 71 37 69 47 66 59 C 63 71 58 80 51 84 Z" fill="#0F172A" />
+      <circle cx="84.5" cy="34.5" r="4.3" fill="#0F172A" />
+      <circle cx="86.1" cy="33.1" r="1.5" fill="#F8FAFC" />
+      <circle cx="83.0" cy="36.0" r="0.65" fill="#F8FAFC" />
+      <path d="M 93 33 L 111 38.5 L 93 39 Z" fill="#0F172A" />
+      <path d="M 93 39 L 111 38.5 L 93 43.5 Z" fill="#253349" />
+      <path d="M 58 82 L 52 89 M 52 89 L 47 90 M 52 89 L 49 93" stroke="#0F172A" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" />
+      <path d="M 64 56 C 52 44 35 33 14 28 C 21 44 36 57 52 63 C 58 65 63 61 64 56 Z" fill="#3B82F6" />
+      <path d="M 62 53 C 50 42 34 32 14 28 C 28 35 44 45 58 55 Z" fill="#74AEFF" />
+      <path d="M 61 59 C 47 56 32 48 18 35 C 25 47 38 58 52 63 C 57 65 61 62 61 59 Z" fill="#2250B5" />
+      <path d="M 49 49 C 40 44 32 40 26 37 L 29 41 C 36 44 43 48 51 52 Z" fill="#F1F5F9" />
+      <path d="M 47 52 C 39 48 32 44 27 41 L 29 44 C 35 47 41 51 49 54 Z" fill="#0F172A" />
+    </g>
+
+    <!-- Eyebrow label -->
+    <text x="364" y="122" fill="#74AEFF" font-family="'Segoe UI', system-ui, -apple-system, sans-serif" font-size="14" font-weight="600" letter-spacing="2.2">ELLIJAY LABS</text>
+
+    <!-- Main title -->
+    <text x="362" y="190" fill="#F8FAFC" font-family="'Plus Jakarta Sans', 'Inter', 'Segoe UI', system-ui, -apple-system, sans-serif" font-size="78" font-weight="700" letter-spacing="-2.4">jaycrest</text>
+
+    <!-- Subtitle -->
+    <text x="364" y="233" fill="#CBD5E1" font-family="'Segoe UI', system-ui, -apple-system, sans-serif" font-size="22" font-weight="400">One-click local AI coding &amp; productivity harness for desktop.</text>
+
+    <!-- Feature pills -->
+    <g transform="translate(364, 260)">
+      <rect x="0" y="0" width="186" height="34" rx="17" fill="#1E293B" fill-opacity="0.85" stroke="#3B82F6" stroke-opacity="0.45" />
+      <circle cx="18" cy="17" r="4" fill="#3B82F6" />
+      <text x="30" y="22" fill="#E2E8F0" font-family="'Segoe UI', system-ui, -apple-system, sans-serif" font-size="13" font-weight="600">Zero-Config llama.cpp</text>
+
+      <rect x="198" y="0" width="152" height="34" rx="17" fill="#1E293B" fill-opacity="0.85" stroke="#38BDF8" stroke-opacity="0.4" />
+      <circle cx="216" cy="17" r="4" fill="#38BDF8" />
+      <text x="228" y="22" fill="#E2E8F0" font-family="'Segoe UI', system-ui, -apple-system, sans-serif" font-size="13" font-weight="600">BYOK Cloud Ready</text>
+
+      <rect x="362" y="0" width="174" height="34" rx="17" fill="#1E293B" fill-opacity="0.85" stroke="#EC4899" stroke-opacity="0.4" />
+      <circle cx="380" cy="17" r="4" fill="#EC4899" />
+      <text x="392" y="22" fill="#E2E8F0" font-family="'Segoe UI', system-ui, -apple-system, sans-serif" font-size="13" font-weight="600">Local + Cloud Image Gen</text>
+
+      <rect x="548" y="0" width="144" height="34" rx="17" fill="#1E293B" fill-opacity="0.85" stroke="#10B981" stroke-opacity="0.4" />
+      <circle cx="566" cy="17" r="4" fill="#10B981" />
+      <text x="578" y="22" fill="#E2E8F0" font-family="'Segoe UI', system-ui, -apple-system, sans-serif" font-size="13" font-weight="600">Offline-First &amp; Fast</text>
+    </g>
+  </g>
+
+  <rect x="0.75" y="0.75" width="1198.5" height="378.5" rx="23.25" stroke="url(#borderGrad)" stroke-width="1.5" />
+</svg>
