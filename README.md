@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="assets/hero-banner.svg" alt="Jaycrest — Local AI for everyone, by Ellijay Labs" width="100%" />
+  <img src="assets/hero-banner-v2.svg" alt="Jaycrest — Local AI for everyone, by Ellijay Labs" width="100%" />
 </p>
 
 <p align="center">
