@@ -22,7 +22,7 @@
 <p align="center">
   <a href="https://github.com/noahdwaddell/jaycrest-releases/releases/latest"><strong>⬇ Download Latest Release</strong></a>
   &nbsp;&nbsp;·&nbsp;&nbsp;
-  <a href="https://github.com/noahdwaddell/jaycrest-releases/releases/tag/v0.2.0"><strong>📋 v0.2.0 Release Notes</strong></a>
+  <a href="https://github.com/noahdwaddell/jaycrest-releases/releases/tag/v0.3.1"><strong>📋 v0.3.1 Release Notes</strong></a>
   &nbsp;&nbsp;·&nbsp;&nbsp;
   <a href="https://buy.stripe.com/4gMaEW93E13i1NM96r8Ra06"><strong>⭐ Get Jaycrest Pro ($39 Launch)</strong></a>
   &nbsp;&nbsp;·&nbsp;&nbsp;
@@ -31,18 +31,18 @@
 
 ---
 
-## Download `v0.2.0`
+## Download `v0.3.1`
 
 | Platform | Package | Architecture | Notes |
 | --- | --- | --- | --- |
-| **Windows** | [`Jaycrest_0.2.0_x64-setup.exe`](https://github.com/noahdwaddell/jaycrest-releases/releases/download/v0.2.0/Jaycrest_0.2.0_x64-setup.exe) | x64 | **Recommended** NSIS installer |
-| **Windows** | [`Jaycrest_0.2.0_x64_en-US.msi`](https://github.com/noahdwaddell/jaycrest-releases/releases/download/v0.2.0/Jaycrest_0.2.0_x64_en-US.msi) | x64 | Enterprise MSI installer |
-| **macOS** | [`Jaycrest_0.2.0_aarch64.dmg`](https://github.com/noahdwaddell/jaycrest-releases/releases/download/v0.2.0/Jaycrest_0.2.0_aarch64.dmg) | Apple Silicon | **Unsigned preview** (Metal) |
-| **Linux** | [`Jaycrest_0.2.0_amd64.AppImage`](https://github.com/noahdwaddell/jaycrest-releases/releases/download/v0.2.0/Jaycrest_0.2.0_amd64.AppImage) | x86_64 | Portable AppImage (Vulkan) |
-| **Linux** | [`Jaycrest_0.2.0_amd64.deb`](https://github.com/noahdwaddell/jaycrest-releases/releases/download/v0.2.0/Jaycrest_0.2.0_amd64.deb) | x86_64 | Debian / Ubuntu package |
-| **Linux** | [`Jaycrest-0.2.0-1.x86_64.rpm`](https://github.com/noahdwaddell/jaycrest-releases/releases/download/v0.2.0/Jaycrest-0.2.0-1.x86_64.rpm) | x86_64 | Fedora / RHEL package |
+| **Windows** | [`Jaycrest_0.3.1_x64-setup.exe`](https://github.com/noahdwaddell/jaycrest-releases/releases/download/v0.3.1/Jaycrest_0.3.1_x64-setup.exe) | x64 | **Recommended** NSIS installer |
+| **Windows** | [`Jaycrest_0.3.1_x64_en-US.msi`](https://github.com/noahdwaddell/jaycrest-releases/releases/download/v0.3.1/Jaycrest_0.3.1_x64_en-US.msi) | x64 | Enterprise MSI installer |
+| **macOS** | [`Jaycrest_0.3.1_aarch64.dmg`](https://github.com/noahdwaddell/jaycrest-releases/releases/download/v0.3.1/Jaycrest_0.3.1_aarch64.dmg) | Apple Silicon | **Unsigned preview** (Metal) |
+| **Linux** | [`Jaycrest_0.3.1_amd64.AppImage`](https://github.com/noahdwaddell/jaycrest-releases/releases/download/v0.3.1/Jaycrest_0.3.1_amd64.AppImage) | x86_64 | Portable AppImage (Vulkan) |
+| **Linux** | [`Jaycrest_0.3.1_amd64.deb`](https://github.com/noahdwaddell/jaycrest-releases/releases/download/v0.3.1/Jaycrest_0.3.1_amd64.deb) | x86_64 | Debian / Ubuntu package |
+| **Linux** | [`Jaycrest-0.3.1-1.x86_64.rpm`](https://github.com/noahdwaddell/jaycrest-releases/releases/download/v0.3.1/Jaycrest-0.3.1-1.x86_64.rpm) | x86_64 | Fedora / RHEL package |
 
-Verify Windows installer checksums with [`SHA256SUMS.txt`](https://github.com/noahdwaddell/jaycrest-releases/releases/download/v0.2.0/SHA256SUMS.txt).
+Verify Windows installer checksums with [`SHA256SUMS.txt`](https://github.com/noahdwaddell/jaycrest-releases/releases/download/v0.3.1/SHA256SUMS.txt).
 
 > This repository hosts public **Jaycrest** installers, SHA-256 digests, and cryptographically signed auto-updater manifests (`latest.json`).
 
@@ -68,7 +68,7 @@ Verify Windows installer checksums with [`SHA256SUMS.txt`](https://github.com/no
     </td>
     <td width="50%" valign="top">
       <h3>🛠️ Full Agentic Workspace</h3>
-      Built-in code editor &amp; inline diffs, embedded terminal, file/symbol/semantic search, approval-gated tools, MCP connectors (with OAuth 2.1), Flock multi-model routing, and an interactive Help Center.
+      Built-in code editor &amp; inline diffs, embedded terminal, file/symbol/semantic search, approval-gated tools, MCP connectors (with OAuth 2.1), Flock multi-model routing, slash commands (including <code>/quota</code>), and an interactive Help Center.
     </td>
   </tr>
   <tr>
@@ -78,7 +78,7 @@ Verify Windows installer checksums with [`SHA256SUMS.txt`](https://github.com/no
     </td>
     <td width="50%" valign="top">
       <h3>🔒 Private, Keychain-Secured &amp; Air-Gap Ready</h3>
-      Local models stay on <code>127.0.0.1</code> with zero telemetry. Optional BYOK keys (OpenRouter, Google AI Studio, Groq, Mistral, Anthropic, OpenAI, NVIDIA) live strictly in your OS keychain. Flip <strong>Air-Gap Lock</strong> to block all external traffic.
+      Local models stay on <code>127.0.0.1</code> with zero telemetry. Optional BYOK keys (OpenRouter, Google AI Studio, Groq, Cerebras, SambaNova, Mistral, DeepSeek, xAI, Anthropic, OpenAI, NVIDIA) live strictly in your OS keychain. Flip <strong>Air-Gap Lock</strong> to block all external traffic.
     </td>
   </tr>
 </table>
@@ -107,7 +107,7 @@ Local inference, hardware scanning, the Model Hub, and BYOK cloud providers are 
 
 ## First-Run & Verification Notes
 
-While code signing & SmartScreen reputation are being established, `v0.2.0` installers are unsigned (in-app auto-updates are still **cryptographically verified** against Jaycrest's embedded minisign public key via `latest.json`).
+While code signing & SmartScreen reputation are being established, `v0.3.1` installers are unsigned (in-app auto-updates are still **cryptographically verified** against Jaycrest's embedded minisign public key via `latest.json`).
 
 <details>
 <summary><strong>Windows — SmartScreen prompt &amp; SHA-256 check</strong></summary>
@@ -115,10 +115,10 @@ While code signing & SmartScreen reputation are being established, `v0.2.0` inst
 SmartScreen may display *"Windows protected your PC"* on a brand-new release. You can verify the downloaded file first in PowerShell:
 
 ```powershell
-Get-FileHash -Algorithm SHA256 .\Jaycrest_0.2.0_x64-setup.exe
+Get-FileHash -Algorithm SHA256 .\Jaycrest_0.3.1_x64-setup.exe
 ```
 
-Compare the output against [`SHA256SUMS.txt`](https://github.com/noahdwaddell/jaycrest-releases/releases/download/v0.2.0/SHA256SUMS.txt), then click **More info → Run anyway**.
+Compare the output against [`SHA256SUMS.txt`](https://github.com/noahdwaddell/jaycrest-releases/releases/download/v0.3.1/SHA256SUMS.txt), then click **More info → Run anyway**.
 </details>
 
 <details>
@@ -137,11 +137,11 @@ xattr -cr /Applications/Jaycrest.app
 For the portable AppImage:
 
 ```bash
-chmod +x Jaycrest_0.2.0_amd64.AppImage
-./Jaycrest_0.2.0_amd64.AppImage
+chmod +x Jaycrest_0.3.1_amd64.AppImage
+./Jaycrest_0.3.1_amd64.AppImage
 ```
 
-On Debian/Ubuntu use `sudo dpkg -i Jaycrest_0.2.0_amd64.deb`, or on Fedora/RHEL use `sudo dnf install Jaycrest-0.2.0-1.x86_64.rpm`.
+On Debian/Ubuntu use `sudo dpkg -i Jaycrest_0.3.1_amd64.deb`, or on Fedora/RHEL use `sudo dnf install Jaycrest-0.3.1-1.x86_64.rpm`.
 </details>
 
 ---
