@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="assets/hero-banner-v2.svg" alt="Jaycrest — Local AI for everyone, by Ellijay Labs" width="100%" />
+  <img src="assets/hero-banner-v2.svg" alt="Jaycrest — Hybrid Local & Cloud AI Workspace, by Ellijay Labs" width="100%" />
 </p>
 
 <p align="center">
@@ -10,13 +10,13 @@
     <img src="https://img.shields.io/github/downloads/noahdwaddell/jaycrest-releases/total?style=for-the-badge&color=10B981&label=Total%20Downloads" alt="Total Downloads" />
   </a>
   <img src="https://img.shields.io/badge/Platforms-Win%20%E2%80%A2%20Mac%20%E2%80%A2%20Linux-24C8DB?style=for-the-badge&logo=tauri&logoColor=white&labelColor=1E293B" alt="Platforms" />
-  <img src="https://img.shields.io/badge/Local--First-No%20Telemetry-0F172A?style=for-the-badge&labelColor=334155" alt="Local-First" />
+  <img src="https://img.shields.io/badge/Local%20%2B%20Cloud-No%20Telemetry-0F172A?style=for-the-badge&labelColor=334155" alt="Local + Cloud, No Telemetry" />
 </p>
 
 <p align="center">
-  <strong>Local AI for everyone.</strong><br />
-  Run powerful local LLMs &amp; image generation on everyday hardware — no Ollama, LM Studio, or Python setup required.<br />
-  Seamless Bring-Your-Own-Key (BYOK) cloud fallback whenever you want frontier models.
+  <strong>One desktop AI workspace for cloud &amp; local.</strong><br />
+  Connect frontier models across 11 BYOK cloud providers (many with free tiers) or run local LLMs &amp; image generation on everyday hardware — no Ollama, LM Studio, or Python setup required.<br />
+  Switch seamlessly between cloud and local, or let <strong>Flock</strong> route every task automatically.
 </p>
 
 <p align="center">
@@ -53,22 +53,12 @@ Verify Windows installer checksums with [`SHA256SUMS.txt`](https://github.com/no
 <table>
   <tr>
     <td width="50%" valign="top">
-      <h3>⚡ Zero-Config Local AI</h3>
-      Bundles <code>llama-server</code> (<code>llama.cpp</code> with Vulkan on Windows/Linux and Metal on macOS) right inside the installer. Pick a model and click <strong>Start</strong> — no separate runtimes or CLI wrangling.
-    </td>
-    <td width="50%" valign="top">
-      <h3>🎯 Hardware-Scored Model Hub</h3>
-      Scans your RAM, VRAM, and GPUs automatically and scores every curated model from <strong>0–100</strong> (<code>Instant</code>, <code>Smooth Hybrid</code>, <code>Usable</code>). Includes Qwen, Gemma, Llama, Phi, Mistral, DeepSeek, GPT-OSS, and GLM.
-    </td>
-  </tr>
-  <tr>
-    <td width="50%" valign="top">
-      <h3>🎨 Local &amp; Cloud Image Generation</h3>
-      On-demand <code>stable-diffusion.cpp</code> runtime (Vulkan/Metal) isolated from <code>llama-server</code> with automatic VRAM handoff on &lt;16 GB GPUs — featuring <strong>SDXL Turbo 1.0</strong> and <strong>SD 1.5</strong>, plus BYOK cloud fallback (OpenAI, Google AI Studio, OpenRouter).
+      <h3>⚡ Hybrid AI — Cloud (BYOK) &amp; Local</h3>
+      Use <strong>11 built-in BYOK cloud providers</strong> (OpenRouter, Google AI Studio, Groq, Cerebras, SambaNova, Mistral, DeepSeek, xAI, Anthropic, OpenAI, NVIDIA) — including free-tier options and live <code>/quota</code> tracking — or run bundled <code>llama-server</code> (<code>llama.cpp</code> with Vulkan/Metal) locally with zero setup.
     </td>
     <td width="50%" valign="top">
       <h3>🛠️ Full Agentic Workspace &amp; Flock</h3>
-      Built-in code editor &amp; inline diffs, embedded terminal, file/symbol/semantic search, approval-gated tools, MCP connectors (with OAuth 2.1), slash commands (including <code>/quota</code>), and an interactive Help Center. Route tasks automatically across local &amp; cloud models or run parallel <code>/swarm</code> workers with <strong>Flock</strong>.
+      Built-in code editor &amp; inline diffs, embedded terminal, file/symbol/semantic search, approval-gated tools, MCP connectors (with OAuth 2.1), slash commands, and an interactive Help Center. Route tasks automatically across cloud &amp; local models or run parallel <code>/swarm</code> workers with <strong>Flock</strong>.
     </td>
   </tr>
   <tr>
@@ -83,12 +73,22 @@ Verify Windows installer checksums with [`SHA256SUMS.txt`](https://github.com/no
   </tr>
   <tr>
     <td width="50%" valign="top">
+      <h3>🎨 Cloud &amp; Local Image Generation</h3>
+      Generate images via BYOK cloud APIs (OpenAI, Google AI Studio, OpenRouter) or an on-demand <code>stable-diffusion.cpp</code> runtime (Vulkan/Metal) isolated from <code>llama-server</code> with automatic VRAM handoff — featuring <strong>SDXL Turbo 1.0</strong> and <strong>SD 1.5</strong>.
+    </td>
+    <td width="50%" valign="top">
       <h3>📄 Document, Data &amp; 3D Studio</h3>
       Preview and convert PDF, DOCX, XLSX, CSV, Markdown, Mermaid diagrams, SVGs, and 3D / Blender <code>.blend</code> assets right beside your chat.
     </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <h3>🎯 Unified Model Hub</h3>
+      Browse curated cloud models alongside local GGUF models (Qwen, Gemma, Llama, Phi, Mistral, DeepSeek, GPT-OSS, GLM). For local runs, Jaycrest scans your RAM, VRAM, and GPUs and scores every model <strong>0–100</strong> (<code>Instant</code>, <code>Smooth Hybrid</code>, <code>Usable</code>).
+    </td>
     <td width="50%" valign="top">
       <h3>🔒 Private, Keychain-Secured &amp; Air-Gap Ready</h3>
-      Local models stay on <code>127.0.0.1</code> with zero telemetry. Optional BYOK keys (OpenRouter, Google AI Studio, Groq, Cerebras, SambaNova, Mistral, DeepSeek, xAI, Anthropic, OpenAI, NVIDIA) live strictly in your OS keychain. Flip <strong>Air-Gap Lock</strong> to block all external traffic.
+      Zero telemetry. API keys live strictly in your OS keychain — never in <code>localStorage</code>. Want everything strictly on-device? Run local models on <code>127.0.0.1</code> and flip <strong>Air-Gap Lock</strong> to block all external traffic.
     </td>
   </tr>
 </table>
@@ -97,14 +97,14 @@ Verify Windows installer checksums with [`SHA256SUMS.txt`](https://github.com/no
 
 ## Free vs. Jaycrest Pro
 
-Local inference, hardware scanning, the Model Hub, and BYOK cloud providers are **free forever**. Jaycrest Pro is a **one-time purchase** with **no subscriptions** — verified 100% offline with Ed25519 keys.
+BYOK cloud providers, local inference, hardware scanning, and the Model Hub are **free forever**. Jaycrest Pro is a **one-time purchase** with **no subscriptions** — verified 100% offline with Ed25519 keys.
 
 | Feature | Free | Jaycrest Pro (`$39` launch · reg. `$59`) |
 | --- | :---: | :---: |
+| 11 BYOK cloud providers (OS keychain), `/quota` & Air-Gap Lock | ✅ | ✅ |
 | Bundled local `llama.cpp` inference & hardware scan | ✅ | ✅ |
-| Curated Model Hub & resumable downloads | ✅ | ✅ |
-| Local & cloud image generation | ✅ | ✅ |
-| BYOK cloud providers (OS keychain) & Air-Gap Lock | ✅ | ✅ |
+| Unified cloud & local Model Hub with resumable downloads | ✅ | ✅ |
+| Cloud & local image generation | ✅ | ✅ |
 | Code editor, diffs, terminal, Git & file/symbol search | ✅ | ✅ |
 | Active project workspaces | 1 | **Unlimited** + semantic indexing |
 | Document & Data Studio exports | Preview + 3 trial exports | **Unlimited** |
