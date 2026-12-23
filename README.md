@@ -67,8 +67,18 @@ Verify Windows installer checksums with [`SHA256SUMS.txt`](https://github.com/no
       On-demand <code>stable-diffusion.cpp</code> runtime (Vulkan/Metal) isolated from <code>llama-server</code> with automatic VRAM handoff on &lt;16 GB GPUs — featuring <strong>SDXL Turbo 1.0</strong> and <strong>SD 1.5</strong>, plus BYOK cloud fallback (OpenAI, Google AI Studio, OpenRouter).
     </td>
     <td width="50%" valign="top">
-      <h3>🛠️ Full Agentic Workspace</h3>
-      Built-in code editor &amp; inline diffs, embedded terminal, file/symbol/semantic search, approval-gated tools, MCP connectors (with OAuth 2.1), Flock multi-model routing, slash commands (including <code>/quota</code>), and an interactive Help Center.
+      <h3>🛠️ Full Agentic Workspace &amp; Flock</h3>
+      Built-in code editor &amp; inline diffs, embedded terminal, file/symbol/semantic search, approval-gated tools, MCP connectors (with OAuth 2.1), slash commands (including <code>/quota</code>), and an interactive Help Center. Route tasks automatically across local &amp; cloud models or run parallel <code>/swarm</code> workers with <strong>Flock</strong>.
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <h3>🦅 Talon — Desktop Vision &amp; Control</h3>
+      Screen capture, click-through on-screen annotations, guarded OS control, and live voice streaming so Jaycrest can see your screen and help directly in context.
+    </td>
+    <td width="50%" valign="top">
+      <h3>📱 Branch — Remote Control</h3>
+      Control Jaycrest from your phone over an end-to-end encrypted Cloud Relay or local LAN / Tailscale with quick QR pairing.
     </td>
   </tr>
   <tr>
